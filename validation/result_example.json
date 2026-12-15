@@ -1,0 +1,15 @@
+{
+  "case_id": "case1-selfmade-bilingual",
+  "updated_image": "/app/output/case1_updated_v1.png",
+  "language_version": "zh+en",
+  "verification_report": "/app/output/labels_verification.md",
+  "labels": [
+    {"id": "L1", "target": "活化能\nActivation energy", "status": "pass", "note": "双语两行，中文在上，英文在下"},
+    {"id": "L2", "target": "温度 (K)\nTemperature (K)", "status": "pass", "note": "错字 Temprature 已修正为双语"},
+    {"id": "L3", "target": "k (s⁻¹)", "status": "pass", "note": "单位写法规范化，上标正确"},
+    {"id": "L4", "target": "二氧化碳\nCO₂", "status": "pass", "note": "化学式下标正确"},
+    {"id": "L5", "target": "k = 1.23 × 10⁻⁵ s⁻¹", "status": "pass", "note": "科学计数法、上标正确"}
+  ],
+  "status": "success",
+  "notes": "本地自备样例验证；非目标图形与关系保持不变；图像工具自动添加的底部水印带属工具级行为，已记录。"
+}
